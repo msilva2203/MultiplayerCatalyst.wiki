@@ -3,6 +3,7 @@
 Welcome to the MultiplayerCatalyst wiki! Let's get started:
 
 1. [Improved Gameplay Framework](https://github.com/msilva2203/MultiplayerCatalyst/wiki/Improved-Gameplay-Framework)
+2. [Attribute Components](https://github.com/msilva2203/MultiplayerCatalyst/wiki/2.-Attribute-Components)
 
 
 
